@@ -14,7 +14,7 @@ ul.index-instances { }
 }
 
 table.tablesorter thead tr .header {
-    min-width: 130px;
+    min-width: 150px;
 }
 
 #site-heading {
